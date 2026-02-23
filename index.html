@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Viajando por Castilla y León</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+        <link rel="shortcut icon" type="image/png" href="favicon.ico">
+    </head>
+    <body>
+        <div class="titulo">
+            <h1>Viajando por Castilla y León</h1>
+            <p>Introduce una ubicación y descubre información sobre sus monumentos.</p>
+        </div>
+        <div class="intro">
+            <p>Mediante esta página web podras buscar y descubrir monumentos por toda Castilla y León, además de eso encontrarás una pequeña descripción
+                para cada uno de los monumentos que encuentres. Es muy simple, tan solo prueba a buscar! </p>
+        </div>
+
+            <input type="text" id="address" placeholder="Introduce una dirección">
+            <button onclick="searchLocation()">Buscar</button>
+
+            <div id="map"></div>
+            <div id="info"></div> <!-- Aquí aparecerá la descripción del monumento -->
+
+            <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+            <script src="script.js"></script>
+        <div id="lista">
+            <h2>Lugares de Interés</h2>
+            <ul>
+                <li>Catedral de Burgos</li>
+                <li>Acueducto de Segovia</li>
+                <li>Catedral de Ávila</li>
+                <li>Catedral de León</li>
+                <li>Universidad de Salamanca</li>
+                <li>Monasterio de San Juan de Duero, Soria</li>
+                <li>Plaza Mayor de Valladolid</li>
+                <li>Catedral de Zamora</li>
+                <li>Catedral de Palencia</li>
+                
+
+            </ul>
+        </div>
+        <div id="imagenes">
+        <img src="imagenes/asador.jfif" alt="Asador" width="300" height="250">
+        <img src="imagenes/logo.png" alt="logo" width="300" height="250">
+        <img src="imagenes/ctdrl.jfif" alt="catedral" width="300" height="250">
+        </div>
+
+    </body>
+</html>
